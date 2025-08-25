@@ -1,5 +1,5 @@
 # Memory matching game
-
+![alt image](https://github.com/Pravink12/Memo_Game/blob/64dfcaa15eaf554ae38274edf2cedec399a0eca2/mmg1.jpg)
 A fun and interactive Memory Matching Game built using **HTML, CSS, and JavaScript**.  
 The objective of the game is to flip two cards at a time and find all the matching pairs.  
 It helps improve focus, memory, and attention span while playing.
